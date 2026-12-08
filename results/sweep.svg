@@ -1,0 +1,51 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 440' width='1000' height='440' font-family='ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='13'>
+<rect width='1000' height='440' rx='12' fill='#ffffff' stroke='#d8dee4'/>
+<text x='70' y='28' font-size='15' font-weight='700' fill='#1f2328'>TTFT p95: cac dot do goc, bo sung va lap lai</text>
+<line x1='70' x2='830' y1='388.0' y2='388.0' stroke='#d8dee4'/><text x='62' y='392.0' text-anchor='end' fill='#57606a'>0</text>
+<line x1='70' x2='830' y1='295.0' y2='295.0' stroke='#d8dee4'/><text x='62' y='299.0' text-anchor='end' fill='#57606a'>5</text>
+<line x1='70' x2='830' y1='202.0' y2='202.0' stroke='#d8dee4'/><text x='62' y='206.0' text-anchor='end' fill='#57606a'>10.0</text>
+<line x1='70' x2='830' y1='109.0' y2='109.0' stroke='#d8dee4'/><text x='62' y='113.0' text-anchor='end' fill='#57606a'>15.0</text>
+<text x='70.0' y='406' text-anchor='middle' fill='#57606a'>0.2</text>
+<text x='108.5' y='406' text-anchor='middle' fill='#57606a'>0.3</text>
+<text x='147.1' y='406' text-anchor='middle' fill='#57606a'>0.4</text>
+<text x='204.9' y='406' text-anchor='middle' fill='#57606a'>0.55</text>
+<text x='271.9' y='406' text-anchor='middle' fill='#57606a'>0.72</text>
+<text x='411.5' y='406' text-anchor='middle' fill='#57606a'>1.09</text>
+<text x='551.0' y='406' text-anchor='middle' fill='#57606a'>1.45</text>
+<text x='690.5' y='406' text-anchor='middle' fill='#57606a'>1.81</text>
+<text x='830.0' y='406' text-anchor='middle' fill='#57606a'>2.17</text>
+<text x='450.0' y='428' text-anchor='middle' fill='#57606a'>request/s</text>
+<text transform='translate(18 217.0) rotate(-90)' text-anchor='middle' fill='#57606a'>TTFT p95 (s)</text>
+<line x1='70' x2='830' y1='350.8' y2='350.8' stroke='#dc2626' stroke-dasharray='6 5' stroke-width='1.6'/><text x='826' y='344.8' text-anchor='end' fill='#dc2626' font-weight='600'>SLO 2 s</text>
+<path d='M271.9,359.4 L411.5,354.4 L551.0,341.4 L690.5,305.4 L830.0,288.4' fill='none' stroke='#2563eb' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='271.9' cy='359.4' r='3.4' fill='#2563eb'/>
+<circle cx='411.5' cy='354.4' r='3.4' fill='#2563eb'/>
+<circle cx='551.0' cy='341.4' r='3.4' fill='#2563eb'/>
+<circle cx='690.5' cy='305.4' r='3.4' fill='#2563eb'/>
+<circle cx='830.0' cy='288.4' r='3.4' fill='#2563eb'/>
+<line x1='846' x2='868' y1='56' y2='56' stroke='#2563eb' stroke-width='3'/><text x='874' y='60' fill='#1f2328'>np1 primary</text>
+<path d='M271.9,360.4 L411.5,310.5 L551.0,268.7' fill='none' stroke='#d97706' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='271.9' cy='360.4' r='3.4' fill='#d97706'/>
+<circle cx='411.5' cy='310.5' r='3.4' fill='#d97706'/>
+<circle cx='551.0' cy='268.7' r='3.4' fill='#d97706'/>
+<line x1='846' x2='868' y1='78' y2='78' stroke='#d97706' stroke-width='3'/><text x='874' y='82' fill='#1f2328'>np2 primary</text>
+<path d='M70.0,376.2 L108.5,363.1 L147.1,359.1 L204.9,354.3' fill='none' stroke='#d97706' stroke-width='2.4' stroke-dasharray='5 4' stroke-linejoin='round'/>
+<circle cx='70.0' cy='376.2' r='3.4' fill='#d97706'/>
+<circle cx='108.5' cy='363.1' r='3.4' fill='#d97706'/>
+<circle cx='147.1' cy='359.1' r='3.4' fill='#d97706'/>
+<circle cx='204.9' cy='354.3' r='3.4' fill='#d97706'/>
+<line x1='846' x2='868' y1='100' y2='100' stroke='#d97706' stroke-width='3' stroke-dasharray='5 4'/><text x='874' y='104' fill='#1f2328'>np2 low-rates</text>
+<path d='M271.9,359.7' fill='none' stroke='#d97706' stroke-width='2.4' stroke-dasharray='5 4' stroke-linejoin='round'/>
+<circle cx='271.9' cy='359.7' r='3.4' fill='#d97706'/>
+<line x1='846' x2='868' y1='122' y2='122' stroke='#d97706' stroke-width='3' stroke-dasharray='5 4'/><text x='874' y='126' fill='#1f2328'>np2 np2-repeat</text>
+<path d='M271.9,71.3' fill='none' stroke='#0f766e' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='271.9' cy='71.3' r='3.4' fill='#0f766e'/>
+<line x1='846' x2='868' y1='144' y2='144' stroke='#0f766e' stroke-width='3'/><text x='874' y='148' fill='#1f2328'>np4 primary</text>
+<path d='M70.0,369.5 L108.5,350.3 L147.1,356.2 L204.9,320.7' fill='none' stroke='#0f766e' stroke-width='2.4' stroke-dasharray='5 4' stroke-linejoin='round'/>
+<circle cx='70.0' cy='369.5' r='3.4' fill='#0f766e'/>
+<circle cx='108.5' cy='350.3' r='3.4' fill='#0f766e'/>
+<circle cx='147.1' cy='356.2' r='3.4' fill='#0f766e'/>
+<circle cx='204.9' cy='320.7' r='3.4' fill='#0f766e'/>
+<line x1='846' x2='868' y1='166' y2='166' stroke='#0f766e' stroke-width='3' stroke-dasharray='5 4'/><text x='874' y='170' fill='#1f2328'>np4 low-rates</text>
+<circle cx='271.9' cy='360.4' r='7' fill='none' stroke='#1f2328' stroke-width='2'/><text x='271.9' y='348.4' text-anchor='middle' fill='#1f2328' font-weight='600' font-size='12'>np2: 17/20 timeout</text>
+</svg>

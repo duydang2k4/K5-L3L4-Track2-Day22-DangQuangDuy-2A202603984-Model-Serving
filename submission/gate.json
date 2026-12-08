@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 5,
+ "why": "Giới hạn sai khác phân phối và mức giảm điểm cho 30 tác vụ vận hành; đây là ngưỡng thử nghiệm, không phải chứng nhận chất lượng sản phẩm."
 }
